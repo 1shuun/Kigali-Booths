@@ -13,6 +13,7 @@ if (menuButton && navigation) {
     link.addEventListener("click", () => {
       navigation.classList.remove("open");
       menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Open navigation");
     });
   });
 }
