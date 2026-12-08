@@ -1,22 +1,41 @@
-KIGALI BOOTHS — REPLACEMENT FILES
+KBOOTHS — WEBSITE UPDATE FILES
 
-IMPORTANT: This package contains 4 website files.
+This update contains:
+- index.html
+- about.html
+- script.js
+- style.css (ADD-ON ONLY — do not replace your existing full stylesheet with it)
 
-1. Replace index.html with the index.html in this package.
-2. Replace about.html with the about.html in this package.
-3. Replace script.js with the script.js in this package.
-4. For style.css, DO NOT replace the existing stylesheet with this short file.
-   Open your existing style.css on GitHub, scroll to the VERY BOTTOM, and paste
-   the complete contents of style.css from this package at the end. Save/commit.
-   This keeps all your existing layout styles and adds the logo/photo styles.
+HOW TO UPDATE GITHUB
 
-Keep these existing image files in the repository root, next to index.html:
+1. Replace index.html with the new index.html.
+2. Replace about.html with the new about.html.
+3. Replace script.js with the new script.js.
+4. IMPORTANT — style.css:
+   Open the existing style.css in your GitHub repository.
+   Do NOT delete the existing stylesheet.
+   Scroll to the very bottom and paste the ENTIRE contents of this package's
+   style.css at the end of your existing style.css, then save/commit.
+
+WHAT CHANGED
+
+- Added Weddings to the event types and occasions.
+- Updated the WhatsApp destination to +250 722 936 324
+  (the number you provided: 0722 936 324).
+- Added a "Tell us about your event" enquiry form with event type, date,
+  estimated guest count, name, phone/WhatsApp, optional email and a message.
+- Form submissions are assembled into a WhatsApp message. There is no database
+  and nothing is sent until the visitor presses Send inside WhatsApp.
+
+KEEP THESE EXISTING IMAGE FILES IN THE REPOSITORY ROOT:
 - kbooths-logo-transparent.png
 - photo-strip-vertical.jpg
 - photo-strip-grid.jpg
 
-Do not upload the ZIP itself as a replacement for the individual images.
-All filenames and capitalization must match exactly.
+Do not replace or delete those image files.
 
-After committing to main, wait 1–3 minutes and refresh:
+After committing to the main branch, wait 1–3 minutes and refresh:
 https://1shuun.github.io/Kigali-Booths/
+
+IMPORTANT: This website form opens WhatsApp; it does not store enquiries in a
+website database. Make sure the WhatsApp account for +250 722 936 324 is active.
